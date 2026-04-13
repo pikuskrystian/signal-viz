@@ -1,6 +1,6 @@
 # SignalViz
 
-Desktop GUI app for signal visualization with C++ math engine and Python UI.
+Desktop GUI application for signal visualization with C++ math engine and Python UI.
 
 ## Architecture
 
